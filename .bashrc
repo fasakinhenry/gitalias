@@ -1,0 +1,20 @@
+alias a='git add .'
+alias gc='git commit -m'
+alias gca='git commit --amend'
+alias p='git push'
+alias pl='git pull'
+alias pup='git push -u origin "$(git branch --show-current)"'
+alias gs='git status'
+alias gss='git status --short'
+# Branch
+alias gb='git branch'
+alias gbc='git switch -c'
+alias gbd='git branch -d'
+alias gsw='git switch'
+# Fetch
+alias gf='git fetch'
+alias gfa='git fetch --all --prune'
+# Log
+alias gl='git log --oneline'
+alias glg='git log --oneline --graph --decorate --all'
+alias glast='git log -1 HEAD'
